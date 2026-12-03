@@ -26,5 +26,12 @@
         "password": "123456",
         "expirydate": "20-11-2027",
         "Allowoffline": true
+    },
+    {
+        "device_id": "45556bca802a3891",
+        "username": "SOJIB",
+        "password": "SOJIB",
+        "expirydate": "25-11-2026",
+        "Allowoffline": false
     }
 ]
