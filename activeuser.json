@@ -33,5 +33,12 @@
         "password": "PROSANTO",
         "expirydate": "25-11-2027",
         "Allowoffline": false
+    },
+    {
+        "device_id": "4f3ea58db14fe6f4",
+        "username": "RTMASIK",
+        "password": "RTMASIK",
+        "expirydate": "25-11-2027",
+        "Allowoffline": false
     }
 ]
